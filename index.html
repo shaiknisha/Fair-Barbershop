@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fair Barbershop Problem Simulation</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <h1>Fair Barbershop Problem Simulation</h1>
+    </header>
+    
+    <main>
+        <aside class="menu">
+            <h2>Input</h2>
+            <label for="barbers">Number of Barbers:</label>
+            <input type="number" id="barbers" name="barbers" min="1"><br>
+            <label for="chairs">Number of Chairs:</label>
+            <input type="number" id="chairs" name="chairs" min="1"><br>
+            <label for="arrivalRate">Customer Arrival Rate (s):</label>
+            <input type="number" id="arrivalRate" name="arrivalRate" min="1"><br>
+            <label for="serviceTime">Service Time (s):</label>
+            <input type="number" id="serviceTime" name="serviceTime" min="1"><br>
+            <button onclick="startSimulation()">Start Simulation</button>
+            <button onclick="stopSimulation()">Stop Simulation</button>
+        </aside>
+        
+        <section class="content">
+            <h2>Visualization</h2>
+            <canvas id="barbershopCanvas" width="800" height="500"></canvas>
+        </section>
+        
+        <aside class="call-to-action">
+            <h2>Output</h2>
+            <div class="status" id="status">Simulation not started</div>
+            <div id="log"></div>
+        </aside>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 Fair Barbershop Simulation</p>
+    </footer>
+    
+    <script src="simulation.js"></script>
+</body>
+</html>
